@@ -1,0 +1,13 @@
+=== STATISTIK NUMPY ===
+Rata-rata: 72.50
+Median: 71.0
+Standar Deviasi: 11.34
+Nilai Min: 57
+Nilai Max: 92
+
+=== RINGKASAN DATA FRAME ===
+Total Baris: 12
+Rata-rata Kelas: 72.5
+Persentase Lulus: 58.33%
+Jumlah Lulus: 7
+Jumlah Tidak Lulus: 5
